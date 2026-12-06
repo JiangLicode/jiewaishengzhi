@@ -5,3 +5,10 @@ team:
     name: JiangLicode
     role: 项目管理者
     githubUsername: JiangLicode
+  - name: 吕政赫
+    role: 硬件＋代码
+    githubUsername: mztkj02
+    links:
+      - label: 本项目手势版源码
+        url: https://github.com/mztkj02/taibai-deskemoji-dance
+    id: 17cced13-67a4-4858-9b76-56769d0642da
